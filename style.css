@@ -1,0 +1,54 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: brown;
+    padding: 10px;
+}
+nav div{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    color: white;
+}
+nav b{
+    color: white;
+    font-size: 30px;
+}
+header h2{
+    color: gold;
+    font-size: 30px;
+
+}
+header h1{
+    font-size: 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+main{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 100px;
+}
+main div .img{
+    width: 350px;
+    gap: 2000px;
+    
+}
+main div{
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    margin-left: 300px;
+}
+main div{
+    display: block;
+    margin: auto;
+}
+div img{
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+}
